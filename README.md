@@ -57,9 +57,6 @@ flowchart LR
 ```
 llm-regression-test-suite/
 ├── .github/workflows/ci.yml
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── src/
 │   ├── golden/
 │   │   └── loader.py            # Load + validate golden dataset from JSON
@@ -173,12 +170,3 @@ Python 3.11 · pytest · dataclasses · csv · json · datetime · GitHub Action
 
 No paid API keys required — runs entirely on mock/simulated responses for CI testing.
 
----
-
-## Resume Bullets
-
-See [`docs/resume-bullets.md`](docs/resume-bullets.md)
-
-## Interview Notes
-
-See [`docs/interview-notes.md`](docs/interview-notes.md)
